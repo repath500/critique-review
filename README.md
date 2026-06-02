@@ -18,6 +18,18 @@ Or use the GitHub shorthand:
 npx skills add repath500/critique-review --skill critique-review
 ```
 
+This repository is now npm-ready for a cleaner installer command. Once the package is published to npm, the preferred install will be:
+
+```bash
+npx critique-review
+```
+
+Until then, you can still use the repo directly or execute the packaged CLI from GitHub after it is tagged:
+
+```bash
+npx github:repath500/critique-review
+```
+
 Download the raw skill Markdown:
 
 ```bash

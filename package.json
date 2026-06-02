@@ -1,0 +1,33 @@
+{
+  "name": "critique-review",
+  "version": "0.1.0",
+  "description": "CLI installer for the critique-review agent skill.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/repath500/critique-review.git"
+  },
+  "homepage": "https://github.com/repath500/critique-review#readme",
+  "bugs": {
+    "url": "https://github.com/repath500/critique-review/issues"
+  },
+  "bin": {
+    "critique-review": "bin/critique-review.js"
+  },
+  "files": [
+    "bin",
+    "critique-review",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai",
+    "agent",
+    "skill",
+    "code-review",
+    "critique"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

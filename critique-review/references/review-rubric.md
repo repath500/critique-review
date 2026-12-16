@@ -101,8 +101,8 @@ Avoid:
 
 ## Verdict Calibration
 
-Use `Request changes` for P0/P1 findings and unresolved P2 findings that can plausibly ship a regression.
+Use `Request changes` only for established `P0`/`P1` findings, or a `P2` finding whose concrete user, data, or contract regression is demonstrated by code trace or executed test. Keep unverified or speculative risks in **Open Questions** rather than blocking the change.
 
-Use `Approve with notes` when findings are optional, already mitigated, or worth tracking but not worth blocking.
+Use `Approve with notes` when findings are optional (`P3`), already mitigated, or minor `P2` follow-ups without a demonstrated regression.
 
-Use `No objection` when no actionable issue was found. Still state checks run and residual risk.
+Use `No objection` when no actionable issue survived disconfirmation. Still state **Checks** run and **Unexamined Scope**.
